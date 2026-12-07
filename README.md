@@ -32,74 +32,74 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by Banque Centrale du Congo — 60 rates. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-07 by Banque Centrale du Congo — 63 rates, first 60 shown. Updated 2026-12-07.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | CDF | buy | 601.34 |
-| AED | CDF | middle | 615.215 |
-| AED | CDF | sell | 629.09 |
-| AOA | CDF | buy | 2.41 |
-| AOA | CDF | middle | 2.465 |
-| AOA | CDF | sell | 2.52 |
-| AUD | CDF | buy | 1462.86 |
-| AUD | CDF | middle | 1496.61 |
-| AUD | CDF | sell | 1530.36 |
+| AED | CDF | buy | 601.06 |
+| AED | CDF | middle | 614.93 |
+| AED | CDF | sell | 628.8 |
+| AOA | CDF | buy | 2.4 |
+| AOA | CDF | middle | 2.455 |
+| AOA | CDF | sell | 2.51 |
+| AUD | CDF | buy | 1453.69 |
+| AUD | CDF | middle | 1487.23 |
+| AUD | CDF | sell | 1520.77 |
 | BIF | CDF | buy | 0.73 |
 | BIF | CDF | middle | 0.75 |
 | BIF | CDF | sell | 0.77 |
-| CAD | CDF | buy | 1548.25 |
-| CAD | CDF | middle | 1583.975 |
-| CAD | CDF | sell | 1619.7 |
-| CHF | CDF | buy | 2592.74 |
-| CHF | CDF | middle | 2652.565 |
-| CHF | CDF | sell | 2712.39 |
-| CNY | CDF | buy | 331.49 |
-| CNY | CDF | middle | 339.135 |
-| CNY | CDF | sell | 346.78 |
-| EUR | CDF | buy | 2389.4 |
-| EUR | CDF | middle | 2444.53 |
-| EUR | CDF | sell | 2499.66 |
-| GBP | CDF | buy | 2863.28 |
-| GBP | CDF | middle | 2929.345 |
-| GBP | CDF | sell | 2995.41 |
-| INR | CDF | buy | 23.78 |
-| INR | CDF | middle | 24.325 |
-| INR | CDF | sell | 24.87 |
-| JPY | CDF | buy | 13.72 |
-| JPY | CDF | middle | 14.035 |
-| JPY | CDF | sell | 14.35 |
-| KWD | CDF | buy | 7075.88 |
-| KWD | CDF | middle | 7239.145 |
-| KWD | CDF | sell | 7402.41 |
+| CAD | CDF | buy | 1546.83 |
+| CAD | CDF | middle | 1582.52 |
+| CAD | CDF | sell | 1618.21 |
+| CHF | CDF | buy | 2593.19 |
+| CHF | CDF | middle | 2653.025 |
+| CHF | CDF | sell | 2712.86 |
+| CNY | CDF | buy | 331.03 |
+| CNY | CDF | middle | 338.67 |
+| CNY | CDF | sell | 346.31 |
+| EUR | CDF | buy | 2385.94 |
+| EUR | CDF | middle | 2440.99 |
+| EUR | CDF | sell | 2496.04 |
+| GBP | CDF | buy | 2858.3 |
+| GBP | CDF | middle | 2924.25 |
+| GBP | CDF | sell | 2990.2 |
+| INR | CDF | buy | 23.75 |
+| INR | CDF | middle | 24.3 |
+| INR | CDF | sell | 24.85 |
+| JPY | CDF | buy | 13.73 |
+| JPY | CDF | middle | 14.05 |
+| JPY | CDF | sell | 14.37 |
+| KWD | CDF | buy | 7050.25 |
+| KWD | CDF | middle | 7212.92 |
+| KWD | CDF | sell | 7375.59 |
 | RWF | CDF | buy | 1.49 |
 | RWF | CDF | middle | 1.525 |
 | RWF | CDF | sell | 1.56 |
-| SAR | CDF | buy | 588.91 |
-| SAR | CDF | middle | 602.5 |
-| SAR | CDF | sell | 616.09 |
+| SAR | CDF | buy | 588.64 |
+| SAR | CDF | middle | 602.22 |
+| SAR | CDF | sell | 615.8 |
 | TZS | CDF | buy | 0.82 |
 | TZS | CDF | middle | 0.84 |
 | TZS | CDF | sell | 0.86 |
 | UGX | CDF | buy | 0.51 |
 | UGX | CDF | middle | 0.525 |
 | UGX | CDF | sell | 0.54 |
-| USD | CDF | buy | 2208.42 |
-| USD | CDF | middle | 2259.38 |
-| USD | CDF | sell | 2310.34 |
+| USD | CDF | buy | 2207.4 |
+| USD | CDF | middle | 2258.33 |
+| USD | CDF | sell | 2309.26 |
 | XAF | CDF | buy | 3.64 |
 | XAF | CDF | middle | 3.725 |
 | XAF | CDF | sell | 3.81 |
-| XDR | CDF | buy | 2955.09 |
-| XDR | CDF | middle | 3023.27 |
-| XDR | CDF | sell | 3091.45 |
-| ZAR | CDF | buy | 127.01 |
-| ZAR | CDF | middle | 129.94 |
-| ZAR | CDF | sell | 132.87 |
+| XDR | CDF | buy | 2951.05 |
+| XDR | CDF | middle | 3019.14 |
+| XDR | CDF | sell | 3087.23 |
+| ZAR | CDF | buy | 126.12 |
+| ZAR | CDF | middle | 129.03 |
+| ZAR | CDF | sell | 131.94 |
 
 </details>
 
-Source: [Official rates published by BCC, served by AllRatesToday](https://allratestoday.com/central-bank-rates-api/bcc/). Rates are as printed by the central bank; AllRatesToday is not affiliated with it.
+[Full table on the Banque Centrale du Congo rates page](https://allratestoday.com/central-bank-rates-api/bcc/) · Source: [Official rates published by BCC, served by AllRatesToday](https://allratestoday.com/central-bank-rates-api/bcc/). Rates are as printed by the central bank; AllRatesToday is not affiliated with it.
 <!-- daily-table:end -->
 
 ## 📦 Installation
