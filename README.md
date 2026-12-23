@@ -32,52 +32,52 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-22 by Banque Centrale du Congo — 63 rates, first 60 shown. Updated 2026-12-22.</summary>
+<summary>Table as text: published 2026-12-23 by Banque Centrale du Congo — 63 rates, first 60 shown. Updated 2026-12-23.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | CDF | buy | 603.71 |
-| AED | CDF | middle | 617.64 |
-| AED | CDF | sell | 631.57 |
-| AOA | CDF | buy | 2.41 |
-| AOA | CDF | middle | 2.465 |
-| AOA | CDF | sell | 2.52 |
-| AUD | CDF | buy | 1435 |
-| AUD | CDF | middle | 1468.11 |
-| AUD | CDF | sell | 1501.22 |
+| AED | CDF | buy | 603.76 |
+| AED | CDF | middle | 617.69 |
+| AED | CDF | sell | 631.62 |
+| AOA | CDF | buy | 2.42 |
+| AOA | CDF | middle | 2.475 |
+| AOA | CDF | sell | 2.53 |
+| AUD | CDF | buy | 1437.99 |
+| AUD | CDF | middle | 1471.17 |
+| AUD | CDF | sell | 1504.35 |
 | BIF | CDF | buy | 0.74 |
 | BIF | CDF | middle | 0.755 |
 | BIF | CDF | sell | 0.77 |
-| CAD | CDF | buy | 1538.93 |
-| CAD | CDF | middle | 1574.44 |
-| CAD | CDF | sell | 1609.95 |
-| CHF | CDF | buy | 2555.5 |
-| CHF | CDF | middle | 2614.465 |
-| CHF | CDF | sell | 2673.43 |
-| CNY | CDF | buy | 330.63 |
-| CNY | CDF | middle | 338.26 |
-| CNY | CDF | sell | 345.89 |
-| EUR | CDF | buy | 2368.41 |
-| EUR | CDF | middle | 2423.06 |
-| EUR | CDF | sell | 2477.71 |
-| GBP | CDF | buy | 2832.57 |
-| GBP | CDF | middle | 2897.925 |
-| GBP | CDF | sell | 2963.28 |
-| INR | CDF | buy | 24 |
-| INR | CDF | middle | 24.555 |
-| INR | CDF | sell | 25.11 |
-| JPY | CDF | buy | 13.7 |
-| JPY | CDF | middle | 14.015 |
-| JPY | CDF | sell | 14.33 |
-| KWD | CDF | buy | 7123.91 |
-| KWD | CDF | middle | 7288.28 |
-| KWD | CDF | sell | 7452.65 |
+| CAD | CDF | buy | 1543.3 |
+| CAD | CDF | middle | 1578.91 |
+| CAD | CDF | sell | 1614.52 |
+| CHF | CDF | buy | 2559.17 |
+| CHF | CDF | middle | 2618.215 |
+| CHF | CDF | sell | 2677.26 |
+| CNY | CDF | buy | 330.55 |
+| CNY | CDF | middle | 338.175 |
+| CNY | CDF | sell | 345.8 |
+| EUR | CDF | buy | 2368.66 |
+| EUR | CDF | middle | 2423.315 |
+| EUR | CDF | sell | 2477.97 |
+| GBP | CDF | buy | 2828.65 |
+| GBP | CDF | middle | 2893.915 |
+| GBP | CDF | sell | 2959.18 |
+| INR | CDF | buy | 23.97 |
+| INR | CDF | middle | 24.52 |
+| INR | CDF | sell | 25.07 |
+| JPY | CDF | buy | 13.72 |
+| JPY | CDF | middle | 14.035 |
+| JPY | CDF | sell | 14.35 |
+| KWD | CDF | buy | 7106.78 |
+| KWD | CDF | middle | 7270.755 |
+| KWD | CDF | sell | 7434.73 |
 | RWF | CDF | buy | 1.5 |
 | RWF | CDF | middle | 1.535 |
 | RWF | CDF | sell | 1.57 |
 | SAR | CDF | buy | 591.24 |
-| SAR | CDF | middle | 604.88 |
-| SAR | CDF | sell | 618.52 |
+| SAR | CDF | middle | 604.885 |
+| SAR | CDF | sell | 618.53 |
 | TZS | CDF | buy | 0.8 |
 | TZS | CDF | middle | 0.82 |
 | TZS | CDF | sell | 0.84 |
@@ -90,12 +90,12 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | XAF | CDF | buy | 3.61 |
 | XAF | CDF | middle | 3.695 |
 | XAF | CDF | sell | 3.78 |
-| XDR | CDF | buy | 2947.01 |
-| XDR | CDF | middle | 3015.01 |
-| XDR | CDF | sell | 3083.01 |
-| ZAR | CDF | buy | 125.02 |
-| ZAR | CDF | middle | 127.905 |
-| ZAR | CDF | sell | 130.79 |
+| XDR | CDF | buy | 2946.4 |
+| XDR | CDF | middle | 3014.385 |
+| XDR | CDF | sell | 3082.37 |
+| ZAR | CDF | buy | 125.1 |
+| ZAR | CDF | middle | 127.985 |
+| ZAR | CDF | sell | 130.87 |
 
 </details>
 
